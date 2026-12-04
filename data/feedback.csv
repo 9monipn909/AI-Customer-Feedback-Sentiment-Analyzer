@@ -1,0 +1,37 @@
+feedback,sentiment
+"The product is excellent and works perfectly",positive
+"I love the quality and quick delivery",positive
+"Great customer support, they solved my issue",positive
+"Very happy with my purchase",positive
+"The experience was smooth and easy",positive
+"Fantastic service and friendly staff",positive
+"The app is simple and useful",positive
+"Good value for money",positive
+"I am satisfied with the service",positive
+"Everything arrived on time",positive
+"The product is amazing",positive
+"Helpful team and quick response",positive
+"The product broke after one day",negative
+"I am unhappy with the poor service",negative
+"Delivery was late and package was damaged",negative
+"Very disappointed with this purchase",negative
+"The app keeps crashing",negative
+"Customer support was rude",negative
+"The quality is terrible",negative
+"My issue was not resolved",negative
+"I want a refund because this is defective",negative
+"Slow response and frustrating experience",negative
+"The order is missing parts",negative
+"This was a waste of money",negative
+"The package arrived today",neutral
+"I contacted support this morning",neutral
+"The order number is 45821",neutral
+"I received the email confirmation",neutral
+"The product is available in three colours",neutral
+"My appointment is scheduled for Monday",neutral
+"The website shows the current status",neutral
+"I placed an order yesterday",neutral
+"The service starts at nine",neutral
+"The item is listed as out of stock",neutral
+"I have used the application twice",neutral
+"The delivery date is shown in my account",neutral
